@@ -1,7 +1,7 @@
 name = "QuantumCollocation"
 uuid = "0dc23a59-5ffb-49af-b6bd-932a8ae77adf"
-authors = ["Aaron Trowbridge <aaron.j.trowbridge@gmail.com> and contributors"]
 version = "0.8.1"
+authors = ["Aaron Trowbridge <aaron.j.trowbridge@gmail.com> and contributors"]
 
 [deps]
 DirectTrajOpt = "c823fa1f-8872-4af5-b810-2b9b72bbbf56"
@@ -30,7 +30,7 @@ ForwardDiff = "1.0.1"
 JLD2 = "0.5"
 LinearAlgebra = "1.10, 1.11"
 NamedTrajectories = "0.5"
-PiccoloQuantumObjects = "0.6"
+PiccoloQuantumObjects = "0.6, 0.10"
 Random = "1.10, 1.11"
 Reexport = "1.2"
 SparseArrays = "1.10, 1.11"
